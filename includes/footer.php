@@ -9,7 +9,7 @@
 
 <body>
     <footer>
-        <p>© 2025 História de Artistas Musicais</p>
+        <p>© 2026 História de Artistas Musicais</p>
     </footer>
 </body>
 </html>
