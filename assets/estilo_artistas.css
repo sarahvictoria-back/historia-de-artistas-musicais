@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Knewave&family=Patrick+Hand&family=Rubik+Mono+One&display=swap');
+.perfil {
+    position: absolute;
+    right: 0;
+    top: -30px;
+    width: 65px;
+    margin-right: 30px;
+}
+
+.sair {
+    position: absolute;
+    right: -45px;
+    top: -23px;
+    width: 60px;
+    margin-right: 8px;
+}
+
+.casa {
+    position: absolute;
+    right: 0;
+    top: -30px;
+    width: 65px;
+    margin-right: 97px;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 10px 20px;
+    gap: -4px;
+    margin-right: -10px;
+}
+
+.cabecalho a {
+    display: inline-block;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    will-change: transform;
+}
+
+.cabecalho a:hover {
+    transform: scale(1.15);
+    opacity: 0.8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pagina-artista {
+    min-height: 100vh;
+    background-color: #5b91ac;
+    color: #123f88;
+    padding: 30px 48px;
+    position: relative;
+}
+
+.conteudo-artista {
+    display: grid;
+    grid-template-columns: 390px 1fr;
+    gap: 46px;
+    align-items: start;
+}
+
+.titulo-genero-artista {
+    width: 430px;
+    height: 126px;
+    background-color: #15448f;
+    color: white;
+    border-radius: 65px;
+    font-family: 'Times New Roman', Times, serif, cursive;
+    font-size: 90px;
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    margin-bottom: 38px;
+    margin-left: 50px;
+}
+
+.titulo-genero-artista span {
+    color: #111a49;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100px;
+}
+
+.foto-artista {
+    width: 550px;
+    height: 470px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto-artista img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.musica-principal {
+    display: block;
+    margin-top: 28px;
+    color: #123f88;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 35px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 90px;
+}
+
+.musica-principal:hover {
+    color: white;
+}
+
+.lado-direito {
+    padding-top: 54px;
+}
+
+.texto-artista {
+    background-color: white;
+    border: 6px solid white;
+    outline: 5px solid #123f88;
+    padding: 50px 20px;
+    max-width: 610px;
+    min-height: 540px;
+    margin: 0 auto;
+    color: #123f88;
+    text-align: center;
+    font-family: 'Knewave', cursive;
+    font-size: 16px;
+    line-height: 1.55;
+    text-transform: uppercase;
+    position: relative;
+}
+
+@media (max-width: 1000px) {
+    .pagina-artista {
+        padding: 25px 20px 80px;
+    }
+
+    .conteudo-artista {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .titulo-genero-artista {
+        width: min(390px, 90vw);
+        font-size: 70px;
+    }
+
+    .foto-artista {
+        width: min(390px, 90vw);
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+    .lado-direito {
+        padding-top: 10px;
+    }
+
+    .texto-artista {
+        max-width: 90vw;
+        min-height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .titulo-genero-artista {
+        height: 95px;
+        font-size: 56px;
+    }
+
+    .titulo-genero-artista span {
+        font-size: 62px;
+    }
+
+    .texto-artista {
+        font-size: 13px;
+        padding: 35px 18px;
+    }
+
+    .musica-principal {
+        font-size: 28px;
+    }
+}

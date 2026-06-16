@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rodapé</title>
+</head>
+
+<body>
+    <footer>
+        <p>© 2025 História de Artistas Musicais</p>
+    </footer>
+</body>
+</html>
